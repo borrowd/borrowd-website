@@ -1,23 +1,30 @@
 <?php
 /*
- * Halloween 2026 costume-swap campaign: seasonal palette + top banner.
- * Included from partials/header.php, so it appears on every page.
- *
- * Turns itself off automatically on $halloween_end (site server time).
- * To turn it off sooner, set $halloween_on = false.
- * To remove it for good: delete this file, partials/halloween-card.php,
- * css/halloween.css, the include line in partials/header.php, and the
- * promo-card include line in index.php.
+ * Halloween 2026 campaign: palette, banner, and home-page promo card.
+ * Ends at midnight on Nov 1 in the visitor's timezone (checked in the
+ * browser). The server turns it off at midnight Nov 1 Hawaii time.
+ * Set $halloween_on = false to turn it off early.
  */
-$halloween_on  = true;
-$halloween_end = '2026-11-01';
+$halloween_on        = true;
+$halloween_end_local = '2026-11-01';           // visitor's local end date
+$halloween_end_utc   = '2026-11-01 10:00:00';  // server end: midnight Nov 1 in Hawaii
 
-$halloween_active = $halloween_on && date('Y-m-d') < $halloween_end;  // also used by index.php for the promo card
+$utc = new DateTimeZone('UTC');
+$halloween_active = $halloween_on
+  && new DateTime('now', $utc) < new DateTime($halloween_end_utc, $utc);  // also used by index.php
 
 if ($halloween_active):
   $hw_css = $_SERVER['DOCUMENT_ROOT'] . '/css/halloween.css';
 ?>
-  <link rel="stylesheet" href="/css/halloween.css?v=<?= @filemtime($hw_css) ?>">
+  <link rel="stylesheet" id="halloween-css" href="/css/halloween.css?v=<?= @filemtime($hw_css) ?>">
+  <style>.hw-off .promo-banner, .hw-off .promo-card-section { display: none !important; }</style>
+  <script>
+  // Turn off once it is Nov 1 on the visitor's device (no "Z" = local time).
+  if (new Date() >= new Date('<?= $halloween_end_local ?>T00:00:00')) {
+    document.documentElement.classList.add('hw-off');
+    document.getElementById('halloween-css').disabled = true;
+  }
+  </script>
 
   <div class="promo-banner" id="promo-banner" role="region" aria-label="Halloween costume swap">
     <div class="container promo-banner__inner">
