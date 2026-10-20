@@ -1,0 +1,7 @@
+# Serve index.php as the directory index.
+DirectoryIndex index.php index.html
+
+# Pages moved from index.html to index.php. Permanently redirect old
+# URLs (e.g. /people/index.html) to their directory URL (/people/).
+RewriteEngine On
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
