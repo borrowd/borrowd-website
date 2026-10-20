@@ -1,0 +1,105 @@
+/* ============================================================
+   Halloween 2026 — seasonal override.
+   Loaded after styles.css by partials/halloween.php, only while
+   the campaign is on. Overrides the brand palette variables and
+   styles the top banner. Nothing in styles.css is changed.
+   ============================================================ */
+
+:root {
+  --indigo-dark:  #4a2770;   /* plum: buttons, headings, links */
+  --indigo-light: #ece3f5;   /* lavender: header, hero, footer bands */
+  --honey-dark:   #b04e17;   /* pumpkin: button hover, accents */
+  --honey-light:  #fdebdd;   /* soft pumpkin bands */
+  --fern-dark:    #4a2770;   /* plum: "Start sharing" button, impact titles + icons */
+  --fern-light:   #ffffff;   /* white: impact section background */
+  --purple-dark:  #9a3f12;   /* deep pumpkin: FAQ heading + questions */
+  --purple-light: #fdebdd;   /* soft pumpkin: FAQ background */
+
+  --color-secondary-hover: var(--honey-dark);  /* "Start sharing" hover: pumpkin, like the other buttons */
+
+  --hw-night:  #2a1740;      /* banner background */
+  --hw-bright: #f08a3c;      /* banner icon + button */
+}
+
+/* Hard-coded blues in styles.css that the variables don't reach */
+.site-footer { border-top-color: #d9cbe8; }
+.member .avatar { background: linear-gradient(135deg, #6b3f9a, #4a2770); }
+
+/* ---------- Top banner ---------- */
+.promo-banner {
+  background: var(--hw-night);
+  color: #fff;
+  font-size: 0.98rem;
+}
+.promo-banner[hidden] { display: none; }
+.promo-banner__inner {
+  position: relative;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 0.6rem 1rem;
+  min-height: 56px;
+  padding-block: 0.6rem;
+  padding-right: 3.25rem;   /* room for the close button */
+  text-align: center;
+}
+.promo-banner__icon { color: var(--hw-bright); flex: none; }
+.promo-banner__text { margin: 0; color: #fff; }
+.promo-banner__text strong { font-weight: 700; }
+.promo-banner__cta {
+  display: inline-flex; align-items: center;
+  min-height: 36px; padding: 0 1rem;
+  border-radius: 999px;
+  background: var(--hw-bright); color: #1f1230;
+  font-weight: 700; font-size: 0.94rem; text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.promo-banner__cta:hover { transform: translateY(-1px); color: #1f1230; }
+.promo-banner__cta:focus-visible,
+.promo-banner__close:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.promo-banner__close {
+  position: absolute; right: 0.5rem; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  border: 0; border-radius: 999px; background: transparent;
+  color: #fff; cursor: pointer;
+}
+.promo-banner__close:hover { background: rgba(255, 255, 255, 0.12); }
+
+@media (max-width: 600px) {
+  .promo-banner__icon { display: none; }
+  .promo-banner__inner { justify-content: flex-start; text-align: left; }
+}
+
+/* ---------- Home page promo card ---------- */
+.promo-card-section { padding-bottom: 0; }
+.promo-card {
+  display: flex; flex-wrap: wrap;
+  border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--color-line); box-shadow: var(--shadow);
+}
+.promo-card__art {
+  flex: 0 0 280px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem; place-items: center; align-content: center;
+  padding: 2.5rem;
+  background: var(--hw-night); color: var(--hw-bright);
+}
+.promo-card__art svg { width: 64px; height: 64px; }
+.promo-card__body {
+  flex: 1 1 420px;
+  padding: clamp(1.75rem, 4vw, 2.5rem) clamp(1.5rem, 4vw, 2.75rem);
+  background: var(--honey-light);
+}
+.promo-card__eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--honey-dark);
+}
+.promo-card__body h2 { margin: 0 0 0.75rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+.promo-card__body p { max-width: 38em; }
+.promo-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.25rem; }
+.promo-card__link { color: var(--color-primary); font-weight: 500; }
+
+@media (max-width: 720px) {
+  .promo-card__art { flex-basis: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 1.5rem; }
+  .promo-card__art svg { width: 44px; height: 44px; }
+}

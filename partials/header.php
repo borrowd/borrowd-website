@@ -8,6 +8,8 @@ $donate_url = 'https://www.every.org/borrowd?code=5d4801ab#/donate';
 ?>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <?php include $_SERVER['DOCUMENT_ROOT'] . '/partials/halloween.php'; /* Halloween 2026 campaign — remove after Oct 31 */ ?>
+
   <header class="site-header">
     <div class="container">
       <nav class="nav" aria-label="Primary">

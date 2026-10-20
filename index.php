@@ -46,6 +46,8 @@
       </div>
     </section>
 
+    <?php if (!empty($halloween_active)) include $_SERVER['DOCUMENT_ROOT'] . '/partials/halloween-card.php'; /* Halloween 2026 campaign */ ?>
+
     <!-- ================= HOW IT WORKS ================= -->
     <section class="section section--white" id="how-it-works">
       <div class="container">
