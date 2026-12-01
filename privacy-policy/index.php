@@ -1,3 +1,4 @@
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/partials/i18n.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +21,7 @@
     <section class="section">
       <div class="container prose">
         <h1>Privacy Policy</h1>
+        <?php i18n_english_only_notice(); ?>
         <p class="effective"><strong>Effective:</strong> August 31, 2025</p>
         <p>Borrow'd ("we," "us," "our") is a U.S.-based nonprofit organization committed to protecting your privacy. This policy explains what we collect, how we use it, and the choices you have.</p>
 

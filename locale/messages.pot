@@ -1,0 +1,1492 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Borrow'd contributors
+# This file is distributed under the same license as the borrowd-website package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: borrowd-website\n"
+"Report-Msgid-Bugs-To: info@borrowd.org\n"
+"POT-Creation-Date: 2026-10-20 11:50-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: champions/index.php
+msgid "Sustainability champions — Borrow'd"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"Start a Borrow'd group for a community you're already part of and help shape "
+"how local sharing grows."
+msgstr ""
+
+#: champions/index.php
+msgid "Become a sustainability champion"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"Start a Borrow'd group for a community you're already part of, and help us "
+"learn what makes local sharing take off."
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"The web app is live and fully featured. Mobile apps are on the way, and "
+"champions shape how everyone after them gets started."
+msgstr ""
+
+#: champions/index.php
+msgid "What champions do"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"Start a group for your building, workplace, campus, neighborhood, or club"
+msgstr ""
+
+#: champions/index.php
+msgid "List a few things you're happy to lend"
+msgstr ""
+
+#: champions/index.php
+msgid "Invite the people around you"
+msgstr ""
+
+#: champions/index.php
+msgid "Tell us honestly what works and what doesn't"
+msgstr ""
+
+#: champions/index.php
+msgid "What you get"
+msgstr ""
+
+#: champions/index.php
+msgid "A direct line to the Borrow'd team"
+msgstr ""
+
+#: champions/index.php
+msgid "Hands-on help getting your group going"
+msgstr ""
+
+#: champions/index.php
+msgid "A real say in what we build next"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"A Founding sharer badge on your Borrow'd profile<br><i>*when profile badge "
+"feature complete</i>"
+msgstr ""
+
+#: champions/index.php
+msgid "Founding sharer badge: a gold trophy with a bee"
+msgstr ""
+
+#: champions/index.php
+msgid "Founding sharer"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"Badge adapted from an icon by <a href=\"https://thenounproject.com/creator/"
+"latyshevaoksana/\" rel=\"noopener\">Oksana Latysheva</a> from Noun Project, "
+"licensed under <a href=\"https://creativecommons.org/licenses/by/3.0/\" "
+"rel=\"license noopener\">CC BY 3.0</a>."
+msgstr ""
+
+#: champions/index.php
+msgid "Sign up"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"After you sign up, you'll go straight to creating your group. If you don't "
+"have a Borrow'd account yet, you'll make one first."
+msgstr ""
+
+#: champions/index.php
+msgid "Name"
+msgstr ""
+
+#: champions/index.php index.php
+msgid "Email"
+msgstr ""
+
+#: champions/index.php
+msgid "City"
+msgstr ""
+
+#: champions/index.php
+msgid "Country"
+msgstr ""
+
+#: champions/index.php
+msgid "What kind of community is it?"
+msgstr ""
+
+#: champions/index.php
+msgid "Apartment building or co-op"
+msgstr ""
+
+#: champions/index.php
+msgid "Workplace"
+msgstr ""
+
+#: champions/index.php
+msgid "Campus"
+msgstr ""
+
+#: champions/index.php
+msgid "Neighborhood"
+msgstr ""
+
+#: champions/index.php
+msgid "Club or organization"
+msgstr ""
+
+#: champions/index.php
+msgid "Other"
+msgstr ""
+
+#: champions/index.php
+msgid "Which community?"
+msgstr ""
+
+#: champions/index.php
+msgid "For example, my housing co-op or our office green team"
+msgstr ""
+
+#: champions/index.php
+msgid "Roughly how many people are in it?"
+msgstr ""
+
+#: champions/index.php
+msgid "Under 6"
+msgstr ""
+
+#: champions/index.php
+msgid "Over 20"
+msgstr ""
+
+#: champions/index.php
+msgid "Why are you interested? <span class=\"optional\">Optional</span>"
+msgstr ""
+
+#: champions/index.php
+msgid "How did you hear about Borrow'd?"
+msgstr ""
+
+#: champions/index.php
+msgid "Choose one"
+msgstr ""
+
+#: champions/index.php
+msgid "A friend or colleague"
+msgstr ""
+
+#: champions/index.php
+msgid "I'd like to join a live onboarding session"
+msgstr ""
+
+#: champions/index.php
+msgid "Leave this empty"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"We'll use your answers to follow up about your group and to learn how "
+"communities use Borrow'd. We won't share them. See our <a href=\"/privacy-"
+"policy/\">Privacy Policy</a>."
+msgstr ""
+
+#: champions/index.php
+msgid "Sign up and create your group"
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"This form is not connected yet. Please email info@borrowd.org to sign up."
+msgstr ""
+
+#: champions/index.php
+msgid "Sending..."
+msgstr ""
+
+#: champions/index.php
+msgid "Thanks! Taking you to create your group..."
+msgstr ""
+
+#: champions/index.php
+msgid ""
+"We couldn't send your sign-up. Check your connection and try again, or email "
+"info@borrowd.org."
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid "Code of Conduct — Borrow'd"
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid ""
+"The shared commitments that keep sharing on Borrow'd built on trust, "
+"respect, and responsibility."
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid "Code of Conduct"
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid ""
+"Borrow'd is built on trust, respect, and responsibility. By using the "
+"platform, you're helping to create a culture where sharing works for "
+"everyone."
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid "As a Borrow'd member, I agree to:"
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid ""
+"<strong>Communicate respectfully.</strong> Treat others with courtesy and "
+"kindness in all interactions."
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid ""
+"<strong>Return items on time.</strong> Honor the timeline agreed with the "
+"item owner."
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid ""
+"<strong>Care for items responsibly.</strong> Return what I borrow in the "
+"same condition I received it — or better."
+msgstr ""
+
+#: code-of-conduct/index.php
+msgid ""
+"<strong>Be accountable.</strong> If something goes wrong, I will communicate "
+"promptly and work toward a fair resolution."
+msgstr ""
+
+#: index.php
+msgid "Borrow'd — Together, we have everything"
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrow'd is an open source, nonprofit platform to help you share within your "
+"communities. Borrow more, buy less."
+msgstr ""
+
+#: index.php
+msgid "Share what you have;"
+msgstr ""
+
+#: index.php
+msgid "Borrow what you need."
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrow'd is an open source nonprofit platform to help you share within your "
+"communities."
+msgstr ""
+
+#: index.php
+msgid ""
+"When we borrow more and buy less, we cut waste and strengthen the "
+"communities we call home."
+msgstr ""
+
+#: index.php
+msgid "Get started ➞"
+msgstr ""
+
+#: index.php
+msgid "Neighbors sharing a bike, a picnic, garden tools, and more"
+msgstr ""
+
+#: index.php partials/header.php
+msgid "How it works"
+msgstr ""
+
+#: index.php
+msgid "Borrow'd helps you share with the people already in your life."
+msgstr ""
+
+#: index.php
+msgid "Three neighbors talking, one holding a basket of vegetables"
+msgstr ""
+
+#: index.php
+msgid "Create or join a group"
+msgstr ""
+
+#: index.php
+msgid ""
+"Groups are made up of people you already know and trust — neighbors, "
+"friends, teammates, coworkers, family. Create a group and invite the people "
+"you want to share with, or join a group you've been invited to."
+msgstr ""
+
+#: index.php
+msgid "An open box of items to share, with a soccer ball beside it"
+msgstr ""
+
+#: index.php
+msgid "Add items"
+msgstr ""
+
+#: index.php
+msgid ""
+"Add what you're willing to share, and your group members do the same. "
+"Together you build a shared inventory of useful things — drills, folding "
+"tables, board games, kayaks — without anyone having to own all of it."
+msgstr ""
+
+#: index.php
+msgid "One neighbor handing a book to another"
+msgstr ""
+
+#: index.php
+msgid "Start borrowing!"
+msgstr ""
+
+#: index.php
+msgid ""
+"Need something you don't own? Search your groups, then request it with a tap "
+"and message to arrange a pickup. Can't find it? Post a Community Request and "
+"anyone in your groups who has one can respond."
+msgstr ""
+
+#: index.php
+msgid ""
+"Walkthrough of the Borrow'd app: viewing a group and its members, searching "
+"for a drill, and messaging a neighbor to borrow it"
+msgstr ""
+
+#: index.php
+msgid "Pause video"
+msgstr ""
+
+#: index.php
+msgid "Play video"
+msgstr ""
+
+#: index.php
+msgid "Replay video"
+msgstr ""
+
+#: index.php
+msgid "Sign up now ➞"
+msgstr ""
+
+#: index.php
+msgid "FAQ"
+msgstr ""
+
+#: index.php
+msgid "Is it free?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Yes! Borrow'd is a nonprofit, community-first platform. There are no fees, "
+"no subscriptions, no ads, and no hidden costs — just neighbors helping "
+"neighbors."
+msgstr ""
+
+#: index.php
+msgid ""
+"We're also fully open source. The entire application is published under the "
+"AGPL v3, which means anyone can read the code, audit how their data is "
+"handled, contribute a feature, or host their own instance. <a href=\"https://"
+"github.com/borrowd/borrowd\">Take a look at the repo</a>."
+msgstr ""
+
+#: index.php
+msgid "Is it in my area?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Yes! Borrow'd works anywhere, because it's built around groups you create, "
+"not a map of strangers. <a href=\"https://app.borrowd.org/groups/create/"
+"\">Start a sharing group</a>, invite your friends, neighbours, or coworkers, "
+"and you're up and running. The app is currently available in English only, "
+"with more languages planned."
+msgstr ""
+
+#: index.php
+msgid "What makes Borrow'd different?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Other platforms help you make an ask. Borrow'd helps you keep track of what "
+"happens next."
+msgstr ""
+
+#: index.php
+msgid ""
+"In a Facebook group or on Nextdoor, the post is the product. You message "
+"people you don't know, negotiate terms on the fly, and hope for the best."
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrow'd is different: sharing happens inside private groups you create and "
+"control, so you're never handing your things to a stranger. Your items "
+"aren't one-off posts. They live in your inventory, and when you lend "
+"something, you see who has it. Lend out seven things and you know where all "
+"seven are."
+msgstr ""
+
+#: index.php
+msgid ""
+"Community requests allow group members to know when their communities need "
+"something that isn't currently available to them on the platform."
+msgstr ""
+
+#: index.php
+msgid "What kinds of things do people share?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Anything you own that sits unused most of the time. Drills, ladders, folding "
+"tables, camping gear, kayaks, board games, projectors, kitchen equipment, "
+"garden tools."
+msgstr ""
+
+#: index.php
+msgid ""
+"A good rule of thumb: if you use it a few times a year and it lives in a "
+"closet, garage, or storage locker, it's a strong candidate. Groups also use "
+"Borrow'd to pass things on for good, so items you've outgrown can find a new "
+"owner instead of a landfill."
+msgstr ""
+
+#: index.php
+msgid "What if nobody I know is using it yet?"
+msgstr ""
+
+#: index.php
+msgid ""
+"That's a normal starting point - all you need to do is create a group and "
+"share the invitation link with the people you want to share with."
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrow'd isn't a marketplace you join hoping to find strangers with the "
+"right stuff. It's a tool for a group you already have: a building, a sports "
+"team, a community group chat that's already active."
+msgstr ""
+
+#: index.php
+msgid ""
+"Create a group, share the invite link, and you're up and running. Five or "
+"six people adding a few items each is enough to be useful almost immediately."
+msgstr ""
+
+#: index.php
+msgid "Is it safe?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Safety on Borrow'd comes down to two things: who you're sharing with, and "
+"what you can see about them."
+msgstr ""
+
+#: index.php
+msgid ""
+"You only share within groups you've chosen to join, and you decide which of "
+"your items are visible to which groups. There are no public listings and "
+"nothing is indexed or shown to people outside your groups."
+msgstr ""
+
+#: index.php
+msgid ""
+"Beyond that, every profile carries transparency metrics drawn from real "
+"activity: successful borrows, successful lends, items given away, any "
+"outstanding return requests, and any past disputes. We deliberately chose "
+"this over a five-star rating system. Stars measure how someone made you "
+"feel; this measures what they actually did."
+msgstr ""
+
+#: index.php
+msgid "What if something gets damaged or lost?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrowers are expected to return items in the same (or better) condition, "
+"and to make it right if something goes wrong. Users agree to the <a href=\"/"
+"code-of-conduct/\">Code of Conduct</a> and <a href=\"/borrower-lender-"
+"agreement/\">Borrower-Lender agreement</a> before any request goes through."
+msgstr ""
+
+#: index.php
+msgid ""
+"If an item hasn't come back after a lender has requested its return, it can "
+"be raised as a dispute, and that becomes part of the record on the profiles "
+"involved. We want to be clear about what that means: <strong>Borrow'd "
+"doesn't insure items or arbitrate between neighbors</strong>."
+msgstr ""
+
+#: index.php
+msgid ""
+"What we do is make track records visible, so accountability is a matter of "
+"reputation among people who already know each other. That's a big part of "
+"why sharing happens inside groups you trust rather than with the general "
+"public."
+msgstr ""
+
+#: index.php
+msgid "Why is Borrow'd a nonprofit?"
+msgstr ""
+
+#: index.php
+msgid ""
+"So it can stay free, ad-free, and on your side. There's no money in a "
+"borrowed drill: no fee worth charging, no cut worth taking, no ads worth "
+"selling against a ladder someone needs twice a year. A for-profit company in "
+"this space eventually has to reshape the product to find revenue, and that "
+"destroys the trust model that sharing depends on."
+msgstr ""
+
+#: index.php
+msgid ""
+"As a registered 501(c)(3), we don't have to. Our mission is simple: to make "
+"borrowing as easy buying. Borrow'd is free, open source, and built to stay "
+"that way."
+msgstr ""
+
+#: index.php
+msgid ""
+"That also means we rely on community support and volunteers to keep running "
+"and growing. If that resonates, there are ways to get involved beyond "
+"borrowing and lending. <a href=\"#help\">See how you can help</a>."
+msgstr ""
+
+#: index.php
+msgid "How can I help?"
+msgstr ""
+
+#: index.php
+msgid ""
+"Start a group. Lend an item. Tell your communities about Borrow'd. The more "
+"people share, the bigger the impact."
+msgstr ""
+
+#: index.php
+msgid ""
+"If you write code, Borrow'd is built in the open. <a href=\"https://"
+"github.com/orgs/borrowd/projects/3\">Browse the project board</a> to find "
+"something to work on, or see the <a href=\"/roadmap/\">roadmap</a> for where "
+"we're headed."
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrow'd is <a href=\"/people/\">built by community, for community</a>. If "
+"you'd like to help in another way, <a href=\"mailto:info@borrowd.org\">we'd "
+"love to hear from you</a>."
+msgstr ""
+
+#: index.php
+msgid "When we reach for each other instead of the store, we…"
+msgstr ""
+
+#: index.php
+msgid "Reduce our impact"
+msgstr ""
+
+#: index.php
+msgid ""
+"Every borrowed item is one less thing bought, stored, or tossed. Borrow'd "
+"helps shrink waste and emissions — one shared ladder at a time."
+msgstr ""
+
+#: index.php
+msgid "Strengthen connections"
+msgstr ""
+
+#: index.php
+msgid ""
+"Borrowing builds more than convenience — it builds trust. From folding "
+"chairs to kayaks, sharing helps us connect over the stuff we only need "
+"sometimes."
+msgstr ""
+
+#: index.php
+msgid "Do more with less"
+msgstr ""
+
+#: index.php
+msgid ""
+"That item you need for your next project? It's probably a few doors down. "
+"Borrowing keeps things moving — and out of the landfill."
+msgstr ""
+
+#: index.php
+msgid "Start sharing"
+msgstr ""
+
+#: index.php
+msgid "Join our community"
+msgstr ""
+
+#: index.php
+msgid ""
+"We'll send occasional updates on the latest in borrowing technology, "
+"borrowing tips, and stories from neighbors using Borrow'd."
+msgstr ""
+
+#: index.php
+msgid "Stay in the loop"
+msgstr ""
+
+#: index.php
+msgid "We respect inboxes. Unsubscribe at any time."
+msgstr ""
+
+#: index.php
+msgid "You're on the list. Thanks for signing up!"
+msgstr ""
+
+#: index.php subscribe.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: partials/footer.php
+msgid "Privacy Policy"
+msgstr ""
+
+#: partials/footer.php
+msgid "Terms of Use"
+msgstr ""
+
+#: partials/footer.php
+msgid "Donate"
+msgstr ""
+
+#: partials/header.php
+msgid "Skip to content"
+msgstr ""
+
+#: partials/header.php
+msgid "Primary"
+msgstr ""
+
+#: partials/header.php
+msgid "Menu"
+msgstr ""
+
+#: partials/header.php people/index.php
+msgid "About"
+msgstr ""
+
+#: partials/header.php
+msgid "About Borrow'd"
+msgstr ""
+
+#: partials/header.php
+msgid "Roadmap"
+msgstr ""
+
+#: partials/header.php
+msgid "Sign in"
+msgstr ""
+
+#: partials/i18n.php
+msgid "Language"
+msgstr ""
+
+#: partials/i18n.php
+msgid "This page is only available in English."
+msgstr ""
+
+#: people/index.php
+msgid "Team — Borrow'd"
+msgstr ""
+
+#: people/index.php
+msgid ""
+"Borrow'd is a nonprofit, volunteer-powered project. Meet the people bringing "
+"it to life."
+msgstr ""
+
+#: people/index.php
+msgid ""
+"Borrow'd is a nonprofit, volunteer-powered project on a mission to make "
+"borrowing as easy as buying."
+msgstr ""
+
+#: people/index.php
+msgid ""
+"It began as a project in the <a href=\"https://climatebase.org/"
+"\">Climatebase accelerator</a> and has been supported by a generous grant "
+"from the <a href=\"https://weedenfoundation.org/\">Weeden Foundation</a>."
+msgstr ""
+
+#: people/index.php
+msgid ""
+"Borrow'd is registered 501(c)(3), built by a diverse team who share a vision "
+"for reducing waste, strengthening community ties, and creating more "
+"sustainable ways of living. <a href=\"/roadmap/\">Check out our roadmap</a> "
+"if you'd like to see how you can help out! If you'd prefer to help out "
+"financially, you <a href=\"https://www.every.org/borrowd?code=5d4801ab#/"
+"donate\">can donate to the project here</a>."
+msgstr ""
+
+#: people/index.php
+msgid "Team"
+msgstr ""
+
+#: people/index.php
+msgid ""
+"Borrow'd was built the same way it's meant to be used — by sharing what we "
+"have. From around the world, our volunteer contributors have brought their "
+"time, skills, and creativity together to make this platform possible. Every "
+"contribution matters, and we're grateful for them all."
+msgstr ""
+
+#: people/index.php
+msgid "Leadership (Board)"
+msgstr ""
+
+#: people/index.php
+msgid "Founder, Executive Director"
+msgstr ""
+
+#: people/index.php
+msgid "Head of Operations"
+msgstr ""
+
+#: people/index.php
+msgid "Head of Technology"
+msgstr ""
+
+#: people/index.php
+msgid "Contributors"
+msgstr ""
+
+#: people/index.php
+msgid "Developer"
+msgstr ""
+
+#: people/index.php
+msgid "Illustrator"
+msgstr ""
+
+#: people/index.php
+msgid "Product Manager"
+msgstr ""
+
+#: people/index.php
+msgid "UX Designer"
+msgstr ""
+
+#: people/index.php
+msgid "Project Alumni"
+msgstr ""
+
+#: people/index.php
+msgid ""
+"Borrow'd has been shaped by many people who shared their time, skills, and "
+"care during earlier chapters of the project. Their contributions helped lay "
+"the groundwork for what exists today, and we're deeply grateful for the role "
+"they played in bringing Borrow'd to life."
+msgstr ""
+
+#: people/index.php
+msgid "Non-profit consultant"
+msgstr ""
+
+#: people/index.php
+msgid "Design Support"
+msgstr ""
+
+#: people/index.php
+msgid "Partnerships"
+msgstr ""
+
+#: people/index.php
+msgid "Lead Developer"
+msgstr ""
+
+#: people/index.php
+msgid "Marketing"
+msgstr ""
+
+#: people/index.php
+msgid "Product Marketing"
+msgstr ""
+
+#: people/index.php
+msgid "QA Engineer"
+msgstr ""
+
+#: people/index.php
+msgid "Design"
+msgstr ""
+
+#: people/index.php
+msgid "Product Director"
+msgstr ""
+
+#: people/index.php
+msgid "Brand Director"
+msgstr ""
+
+#: people/index.php
+msgid "Project Manager"
+msgstr ""
+
+#: people/index.php
+msgid "Legal"
+msgstr ""
+
+#: people/index.php
+msgid "We are deeply grateful for the generous legal support provided by:"
+msgstr ""
+
+#: people/index.php
+msgid "Supervising Attorney"
+msgstr ""
+
+#: people/index.php
+msgid "Clinic Associate"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Roadmap — Borrow'd"
+msgstr ""
+
+#: roadmap/index.php
+msgid ""
+"The Borrow'd application roadmap: what's live, what's next, and how to "
+"contribute to our open-source project."
+msgstr ""
+
+#: roadmap/index.php
+msgid "Application roadmap"
+msgstr ""
+
+#: roadmap/index.php
+msgid ""
+"Borrow'd is an open-source, nonprofit project making it easy for people to "
+"share what they already have instead of buying more. We're building trust-"
+"based tools that strengthen community resilience, reduce waste, and make "
+"access more equitable."
+msgstr ""
+
+#: roadmap/index.php
+msgid ""
+"We've moved through a few rounds of user testing and pushing toward our "
+"public launch, and we'd love your help getting there. <a href=\"https://"
+"github.com/orgs/borrowd/projects/3\" target=\"_blank\" rel=\"noopener\">Pick "
+"up a 'ready for dev issue' or join the conversation.</a> Every commit moves "
+"us closer to a world with less stuff and more sharing — <a "
+"href=\"mailto:info@borrowd.org\">let us know you're interested</a> or <a "
+"href=\"http://meet.google.com/mff-gxpp-gsb\" target=\"_blank\" "
+"rel=\"noopener\">join us at our weekly development session on Mondays at "
+"18:30 EST (UTC-05:00)</a>."
+msgstr ""
+
+#: roadmap/index.php
+msgid "Backend:"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Frontend:"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Database:"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Hosting / Storage:"
+msgstr ""
+
+#: roadmap/index.php
+msgid "AGPL v3 (fully open-source, contributions welcome)"
+msgstr ""
+
+#: roadmap/index.php
+msgid "License:"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Repo:"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Currently under development"
+msgstr ""
+
+#: roadmap/index.php
+msgid ""
+"Current work is tracked live on our <a href=\"https://github.com/orgs/"
+"borrowd/projects/3\" target=\"_blank\" rel=\"noopener\">GitHub project "
+"board</a>."
+msgstr ""
+
+#: roadmap/index.php
+msgid "In progress"
+msgstr ""
+
+#: roadmap/index.php
+msgid "iOS and Android downloadable applications"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Site / content internationalization"
+msgstr ""
+
+#: roadmap/index.php
+msgid "On radar features"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Location"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Calendar"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Progress so far"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Everything below has already shipped."
+msgstr ""
+
+#: roadmap/index.php
+msgid "33 issues"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Pilot Feedback & Redesign"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Trust levels removed entirely, replaced by per-group item sharing"
+msgstr ""
+
+#: roadmap/index.php
+msgid "In-application notifications"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Ownership transfer / item giveaway"
+msgstr ""
+
+#: roadmap/index.php
+msgid "New user profile transparency metrics"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Community requests feature"
+msgstr ""
+
+#: roadmap/index.php
+msgid "In-application messaging & settings update"
+msgstr ""
+
+#: roadmap/index.php
+msgid "137 issues"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Community Pilot"
+msgstr ""
+
+#: roadmap/index.php
+msgid ""
+"Full mobile-first redesign across Search, Inventory, Item, and Group pages"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Onboarding flow rebuilt"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Privacy hardening"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Security pass (SQL-injection, secure cookies)"
+msgstr ""
+
+#: roadmap/index.php
+msgid "\"Return of Item\" flow shipped"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Search/pagination stabilized"
+msgstr ""
+
+#: roadmap/index.php
+msgid "72 issues"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Beta"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Access-code gate ahead of the marketing-site launch"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Object-level permissions locking down Group and Item access"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Borrowing flow MVP"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Profile and auth flows rebuilt"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Inventory page created"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Member management and moderator tooling"
+msgstr ""
+
+#: roadmap/index.php
+msgid "46 issues"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Alpha"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Groups and Items built from scratch, with search and filtering"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Group invites and moderator-approval join flow"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Media storage and production hosting stood up"
+msgstr ""
+
+#: roadmap/index.php
+msgid "Email notifications"
+msgstr ""
+
+#: roadmap/index.php
+msgid "app.borrowd.org opened for the alpha"
+msgstr ""
+
+#: subscribe.php
+msgid "Method not allowed."
+msgstr ""
+
+#: subscribe.php
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: subscribe.php
+msgid "Thanks! You're on the list."
+msgstr ""
+
+#: subscribe.php
+msgid "You're already subscribed."
+msgstr ""
+
+#: whats-new/index.php
+msgid "What's new — Borrow'd"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Community Requests, group-by-group sharing, in-app messaging, giveaways and "
+"more. Everything that changed in Borrow'd ahead of public launch."
+msgstr ""
+
+#: whats-new/index.php
+msgid "What's new in Borrow'd"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Our pilot community spent months telling us what was getting in the way of "
+"sharing. We spent the summer building the answers."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Here is what changed, in detail, starting with the biggest."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Community Requests"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"When you can't find what you're looking for, you don't have to give up or "
+"buy new. You can just ask."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"We built Borrow'd around a shared inventory owned by your trusted community. "
+"But no inventory can anticipate everything a community might need. Someone "
+"in your group almost certainly owns the thing you need. They just haven't "
+"thought to list it yet."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Search first"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Search your groups for what you need. If it's already listed, request it the "
+"way you always have."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Ask if it isn't there"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Head to Community Requests and fill out a short form: a category, a name, "
+"and a sentence or two about what you're after. Everyone in your groups sees "
+"it."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Connect and borrow"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Anyone who has it can respond, and they'll be walked through the same simple "
+"flow they'd use to add any item. Message them, arrange pickup, done."
+msgstr ""
+
+#: whats-new/index.php
+msgid "The details"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>Who sees your request:</strong> everyone who shares an active group "
+"with you, and nobody else. Requests don't go out to the wider internet."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>Three at a time:</strong> you can have up to three open requests. It "
+"keeps the page useful for everyone and keeps requests specific enough that "
+"people can actually act on them."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>Not your thing? Dismiss it.</strong> If you can't help with a "
+"request, dismiss it and it disappears from your view without notifying "
+"anyone."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>Closing the loop:</strong> when someone comes through, mark the "
+"request fulfilled. If you no longer need the item, cancel it."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Trust levels are gone. Sharing is by group."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Every item you add now has its own sharing setting: all of your groups, or "
+"only the ones you pick."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Trust levels asked you to sort the people in your life into tiers, then sort "
+"your belongings to match. In testing, almost nobody used them the way we "
+"expected, and plenty of people told us the tiers felt uncomfortable to "
+"assign. Sorting your neighbours into rankings is not how sharing actually "
+"works."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"So we removed trust levels entirely and replaced them with something closer "
+"to how people already think: you already chose who's in each group, so let "
+"the group do the work. When you add an item, you choose whether it goes to "
+"all of your groups or just some of them. Your book club doesn't need to see "
+"your power tools. Now they don't have to."
+msgstr ""
+
+#: whats-new/index.php
+msgid "If you were already using Borrow'd"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Your items are still yours and still shared, and nothing was hidden or "
+"deleted in the change. But sharing settings that were previously driven by "
+"trust levels are now driven by groups, so it's worth a few minutes in your "
+"inventory to confirm each item is shared where you want it. If you only "
+"belong to one group, there's nothing to do."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Messaging, inside Borrow'd"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Ask a question about an item without leaving the app or trading phone "
+"numbers."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Borrowing runs on small logistical questions. Does the drill come with bits? "
+"Are you around this weekend? Until now, answering those meant taking the "
+"conversation somewhere else, which meant handing a neighbour your phone "
+"number before you'd agreed to anything."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Conversations now live in Borrow'd, and each one is attached to the item "
+"you're discussing. There's no guessing which drill someone meant, and when "
+"you come back to an item later the history is right there. Start a chat from "
+"any item page, and turn it into a borrow request whenever you're ready."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>You set the terms:</strong> a setting on your profile controls "
+"whether people can message you before they've made a request. Turn it off "
+"and your inbox stays quiet until someone actually wants to borrow something."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>Conversations tidy themselves:</strong> when a request is accepted "
+"or an item is no longer available, related chats close on their own with a "
+"note explaining why, so nobody is left waiting on a reply that isn't coming."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"<strong>Group context is built in:</strong> each conversation shows which "
+"group and which listing it came from, so you always know how you know "
+"someone."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Also new"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Smaller changes, mostly drawn from things pilot users told us were missing."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Giveaways"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Some things you don't want back. List an item as a giveaway for anyone in "
+"your groups to claim, or offer it directly to one person. Ownership "
+"transfers in the app, and people who are turned down stay anonymous to each "
+"other."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Returns and disputes"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Lenders can now request an item back rather than waiting and hoping. Either "
+"side can flag a dispute if something goes wrong, and a lender can confirm a "
+"return without needing the borrower to act first."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Notifications on your terms"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"A notification bell with unread counts, plus a settings page where you "
+"choose exactly which updates you get and whether each one arrives in the "
+"app, by email, or both."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Tell me when it's free"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Found the right item but someone else has it? Subscribe to it and we'll let "
+"you know the moment it comes back."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Profile transparency"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Profiles now show borrows and lends completed, items given away, returns "
+"requested, and past disputes. Everyone can see the same information about "
+"everyone else, including you about yourself."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Smaller things"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Delete your account and your data at any time. The FAQ now lives inside the "
+"app. Photo uploads doubled to 10MB. Pending members can cancel their own "
+"join requests. Sentence case and spacing fixed app-wide."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Questions"
+msgstr ""
+
+#: whats-new/index.php
+msgid "Do I need to redo my sharing settings?"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Only if you belong to more than one group. Nothing was hidden or deleted "
+"when trust levels were removed, but sharing is now decided by group rather "
+"than by tier, so it's worth opening your inventory and confirming each item "
+"is shared where you'd expect. If you're in a single group, everything "
+"behaves as it did."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Can I stop people from messaging me?"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Yes. There's a setting on your profile that controls whether members can "
+"start a conversation with you before making a borrow request. With it off, "
+"you'll only hear from people who are actually asking to borrow something."
+msgstr ""
+
+#: whats-new/index.php
+msgid "What happens if a borrow goes wrong?"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"If an item isn't coming back on time, the lender can send a return request. "
+"If either side thinks something has gone wrong, they can raise a dispute, "
+"which flags the borrow and records it on both profiles once it's resolved."
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Borrow'd doesn't arbitrate. These tools exist to make the situation visible "
+"and on the record so the people involved can sort it out, which is why the "
+"resolution history is public on profiles. As always, we recommend lending to "
+"people you trust, and our <a href=\"/code-of-conduct/\">Code of Conduct</a> "
+"sets out what we expect of everyone."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Which notifications can I turn off?"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Nearly all of them. The settings page lists every type of update Borrow'd "
+"sends, from borrow requests to group membership changes, and you choose for "
+"each one whether it reaches you in the app, by email, or both. A small "
+"number tied to active borrows stay on so nobody misses a request they've "
+"agreed to."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Is there a phone app?"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Not yet. Borrow'd is built mobile-first and works in your phone's browser, "
+"and downloadable iOS and Android apps are on the roadmap along with "
+"location, calendar, and translation into other languages. You can follow "
+"that work on our <a href=\"/roadmap/\">roadmap</a>."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Who built all this?"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Volunteers, mostly. Borrow'd is a nonprofit and the code is open source "
+"under AGPL v3. Everything described on this page was built in the open and "
+"can be read, audited, or improved by anyone at <a href=\"https://github.com/"
+"borrowd/borrowd\" target=\"_blank\" rel=\"noopener\">our GitHub repository</"
+"a>. If you'd like to help, <a href=\"/roadmap/\">the roadmap explains how to "
+"get involved</a>."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Try it with your people"
+msgstr ""
+
+#: whats-new/index.php
+msgid ""
+"Borrow'd is free, nonprofit, and open source. It works best when the people "
+"you already trust are on it with you."
+msgstr ""
+
+#: whats-new/index.php
+msgid "Sign in to Borrow'd ➞"
+msgstr ""
+
+#: whats-new/index.php
+msgid "See what we're building next"
+msgstr ""

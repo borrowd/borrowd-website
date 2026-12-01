@@ -1,3 +1,4 @@
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/partials/i18n.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +21,7 @@
     <section class="section">
       <div class="container prose">
         <h1>Terms of Use</h1>
+        <?php i18n_english_only_notice(); ?>
         <p class="effective"><strong>Updated:</strong> 2025.08.21</p>
 
         <h2>Introduction</h2>

@@ -1,3 +1,4 @@
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/partials/i18n.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +21,7 @@
     <section class="section">
       <div class="container prose">
         <h1>Borrow'd User Liability Agreement</h1>
+        <?php i18n_english_only_notice(); ?>
         <p><strong>RELEASE AND WAIVER OF LIABILITY AGREEMENT</strong><br>
         Effective as of 2025.08.21<br>
         <strong>Borrow'd, Inc. ("Borrow'd")</strong></p>

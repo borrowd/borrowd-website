@@ -20,7 +20,12 @@
   let inView = false;
   let userPaused = false;
 
-  const labels = { playing: 'Pause video', paused: 'Play video', ended: 'Replay video' };
+  // Translated labels come from data-label-* attributes on the button.
+  const labels = {
+    playing: btn.dataset.labelPlaying || 'Pause video',
+    paused: btn.dataset.labelPaused || 'Play video',
+    ended: btn.dataset.labelEnded || 'Replay video',
+  };
   function setState(state) {
     btn.dataset.state = state;
     btn.setAttribute('aria-label', labels[state]);

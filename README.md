@@ -4,6 +4,57 @@ The marketing website for [Borrow'd](https://borrowd.org), an open source,
 nonprofit platform for sharing within your communities. The app itself lives
 in [borrowd/borrowd](https://github.com/borrowd/borrowd).
 
+## Translation
+
+Pages are written in English, and each translatable string is wrapped in a
+helper from `partials/i18n.php`:
+
+- `<?= t('Plain text') ?>` for text and attribute values (HTML-escaped).
+- `<?= t_html('Text with <a href="/roadmap/">a link</a>.') ?>` for text with
+  inline markup. Keep each sentence whole, links included. Translators can
+  move the tags but not change them; a translation that adds, drops or edits
+  a tag falls back to English.
+- `<?= t_js('Text') ?>` inside inline `<script>` blocks; it outputs a quoted
+  JavaScript string.
+
+Use single-quoted PHP strings (`\'` for apostrophes) and write characters
+rather than HTML entities in `t()` strings.
+
+Every page loads `partials/i18n.php` with `require_once` on its first line, before any output.
+The legal pages (privacy policy, terms of use, borrower-lender agreement and
+liability agreement) stay in English: they aren't extracted, and visitors
+using another language see a notice saying so.
+
+### Language choice
+
+The language comes from `?lang=<code>` (remembered in a `lang` cookie), then
+that cookie, then the browser's `Accept-Language` header, then English. URLs
+stay the same in every language. Only languages listed in `I18N_PUBLIC` in
+`partials/i18n.php` appear in the footer switcher, get `hreflang` links and
+are picked from the browser; any language with a catalogue can be previewed
+with `?lang=<code>` before it is listed.
+
+### Catalogues and Weblate
+
+Catalogues are gettext files in `locale/`: `messages.pot` is the template,
+`<lang>/LC_MESSAGES/messages.po` holds each translation, and the compiled
+`messages.mo` next to it is what the site reads. Translators edit the `.po`
+files in Weblate. After changing page text, run (needs GNU gettext):
+
+```sh
+bin/i18n extract   # update messages.pot and every messages.po
+bin/i18n compile   # rebuild the messages.mo files
+```
+
+`bin/i18n add <lang>` starts a new language.
+
+The Weblate component uses:
+
+- File format: gettext PO file
+- File mask: `locale/*/LC_MESSAGES/messages.po`
+- Template for new translations: `locale/messages.pot`
+- Add-ons: "Update PO files to match POT (msgmerge)" and "Generate MO files"
+
 ## License
 
 This repository holds both code and content, and each is licensed separately.
