@@ -5,3 +5,15 @@ DirectoryIndex index.php index.html
 # URLs (e.g. /people/index.html) to their directory URL (/people/).
 RewriteEngine On
 RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+
+# Newsletter credentials: subscribe.php reads this file from disk, so it
+# never needs to be served, even if PHP stops handling .php files.
+<Files "emailoctopus-config.php">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</Files>
