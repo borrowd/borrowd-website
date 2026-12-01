@@ -77,6 +77,4 @@ The following are not covered by either license:
   is used:
   - Icons from [Font Awesome Free](https://fontawesome.com/license/free),
     CC BY 4.0.
-  - The champion badge (`assets/trophy.png`, `assets/trophy-gray.png`), adapted from an icon by
-    [Oksana Latysheva](https://thenounproject.com/creator/latyshevaoksana/)
-    from Noun Project, CC BY 3.0.
+  
