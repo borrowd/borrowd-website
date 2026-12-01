@@ -30,9 +30,10 @@ using another language see a notice saying so.
 The language comes from `?lang=<code>` (remembered in a `lang` cookie), then
 that cookie, then the browser's `Accept-Language` header, then English. URLs
 stay the same in every language. Only languages listed in `I18N_PUBLIC` in
-`partials/i18n.php` appear in the footer switcher, get `hreflang` links and
-are picked from the browser; any language with a catalogue can be previewed
-with `?lang=<code>` before it is listed.
+`partials/i18n.php` appear in the footer switcher, get `hreflang` links, are
+picked from the browser and are remembered in the cookie. Any other language
+with a catalogue can be previewed one page at a time with `?lang=<code>`
+before it is listed.
 
 ### Catalogues and Weblate
 

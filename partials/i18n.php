@@ -16,9 +16,9 @@
 
 const I18N_DEFAULT = 'en';
 
-// Languages offered in the switcher, hreflang links and browser detection.
-// Any other language with a compiled catalogue can still be previewed with
-// ?lang=<code>.
+// Languages offered in the switcher, hreflang links and browser detection,
+// and the only ones remembered in the cookie. Any other language with a
+// compiled catalogue can be previewed one page at a time with ?lang=<code>.
 const I18N_PUBLIC = ['en'];
 
 const I18N_NAMES = [
@@ -77,11 +77,16 @@ function i18n_from_accept_language(string $header): ?string
     return null;
 }
 
+function i18n_is_public(mixed $lang): bool
+{
+    return in_array($lang, I18N_PUBLIC, true);
+}
+
 /** Picks the language from ?lang=, then the cookie, then the browser. */
 function i18n_detect(): string
 {
     $requested = $_GET['lang'] ?? null;
-    if (i18n_is_available($requested)) {
+    if (i18n_is_public($requested)) {
         setcookie(I18N_COOKIE, $requested, [
             'expires'  => time() + 365 * 24 * 60 * 60,
             'path'     => '/',
@@ -90,9 +95,14 @@ function i18n_detect(): string
         ]);
         return $requested;
     }
+    if (i18n_is_available($requested)) {
+        return $requested;  // preview: this page only, nothing remembered
+    }
 
+    // A cookie for a language that isn't public (left by an earlier preview,
+    // or a language since withdrawn) is ignored.
     $saved = $_COOKIE[I18N_COOKIE] ?? null;
-    if (i18n_is_available($saved)) {
+    if (i18n_is_public($saved)) {
         return $saved;
     }
 
