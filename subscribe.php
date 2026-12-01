@@ -4,6 +4,8 @@
 // which returns ['api_key' => '...', 'list_id' => '...'].
 // Responds with JSON: {"ok": bool, "message": string} and a matching HTTP status.
 
+require_once __DIR__ . '/partials/i18n.php';
+
 header('Content-Type: application/json');
 
 function respond(int $status, bool $ok, string $message): void
@@ -14,14 +16,14 @@ function respond(int $status, bool $ok, string $message): void
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    respond(405, false, 'Method not allowed.');
+    respond(405, false, i18n_translate('Method not allowed.'));
 }
 
 $config = require __DIR__ . '/emailoctopus-config.php';
 
 if (empty($config['api_key']) || empty($config['list_id'])) {
     error_log('subscribe.php: api_key or list_id missing from emailoctopus-config.php');
-    respond(500, false, 'Something went wrong. Please try again.');
+    respond(500, false, i18n_translate('Something went wrong. Please try again.'));
 }
 
 // Accept a regular form post (FormData) or a JSON body.
@@ -33,7 +35,7 @@ if ($email === null) {
 $email = trim((string) $email);
 
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    respond(422, false, 'Please enter a valid email address.');
+    respond(422, false, i18n_translate('Please enter a valid email address.'));
 }
 
 $url = 'https://api.emailoctopus.com/lists/' . rawurlencode($config['list_id']) . '/contacts';
@@ -55,23 +57,23 @@ $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 
 if ($body === false) {
     error_log('subscribe.php: cURL error: ' . curl_error($ch));
-    respond(502, false, 'Something went wrong. Please try again.');
+    respond(502, false, i18n_translate('Something went wrong. Please try again.'));
 }
 
 if ($status >= 200 && $status < 300) {
-    respond(200, true, "Thanks! You're on the list.");
+    respond(200, true, i18n_translate("Thanks! You're on the list."));
 }
 
 // Contact already on the list.
 if ($status === 409) {
-    respond(200, true, "You're already subscribed.");
+    respond(200, true, i18n_translate("You're already subscribed."));
 }
 
 // Anything else: log the API response so it shows in the PHP error log.
 error_log('subscribe.php: EmailOctopus returned ' . $status . ': ' . $body);
 
 if ($status === 422) {
-    respond(422, false, 'Please enter a valid email address.');
+    respond(422, false, i18n_translate('Please enter a valid email address.'));
 }
 
-respond(502, false, 'Something went wrong. Please try again.');
+respond(502, false, i18n_translate('Something went wrong. Please try again.'));

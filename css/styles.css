@@ -595,3 +595,11 @@ h1 .line {
 
 /* Spam trap, kept off-screen rather than display:none so bots still fill it */
 .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* ---------- Translation ---------- */
+.lang-switcher { display: flex; gap: 1rem; list-style: none; margin: 0; padding: 0; font-size: 0.95rem; }
+.lang-switcher [aria-current] { font-weight: 700; }
+.english-only-notice {
+  padding: 0.75rem 1rem; border-radius: var(--radius-sm);
+  background: var(--honey-light); color: var(--color-ink);
+}

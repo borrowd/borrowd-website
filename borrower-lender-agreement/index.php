@@ -1,3 +1,4 @@
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/partials/i18n.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +21,7 @@
     <section class="section">
       <div class="container prose">
         <h1>Borrower-Lender Agreement for Item Sharing via Borrow'd</h1>
+        <?php i18n_english_only_notice(); ?>
         <p>This agreement ("Agreement") is entered into between the individual lending the item ("Lender") and the individual borrowing the item ("Borrower") in connection with the Borrow'd platform.</p>
         <p>Borrow'd, Inc. ("Borrow'd") is a neutral online platform that facilitates community-based item sharing. <strong>Borrow'd is not a party to this Agreement and disclaims all liability arising from any transactions, use, or disputes between Borrower and Lender.</strong></p>
 

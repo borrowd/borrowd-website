@@ -1,0 +1,62 @@
+#!/usr/bin/env bash
+# Translation catalogue tasks. Needs GNU gettext (xgettext, msgmerge, msgfmt).
+#
+#   bin/i18n extract   Rebuild locale/messages.pot from the pages and update
+#                      every locale/<lang>/LC_MESSAGES/messages.po to match.
+#   bin/i18n compile   Compile each messages.po into messages.mo, which the
+#                      site reads at runtime.
+#   bin/i18n add <lang>  Start a new language catalogue, e.g. bin/i18n add fr.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+POT=locale/messages.pot
+
+# Pages kept in English only are left out, so their text never reaches
+# translators. The shared partials they include are still extracted.
+SOURCES=(
+  index.php
+  champions/index.php
+  code-of-conduct/index.php
+  people/index.php
+  roadmap/index.php
+  whats-new/index.php
+  partials/header.php
+  partials/footer.php
+  partials/i18n.php
+  subscribe.php
+)
+
+catalogues() { find locale -path '*/LC_MESSAGES/messages.po' | sort; }
+
+case "${1:-}" in
+  extract)
+    mkdir -p locale
+    # Links stay inside their sentence so translators can reorder them;
+    # t_html() rejects translations that change the markup, so xgettext's
+    # embedded-URL warnings are filtered out.
+    xgettext --language=PHP --from-code=UTF-8 \
+      --keyword= --keyword=t --keyword=t_html --keyword=t_js --keyword=i18n_translate \
+      --add-comments=TRANSLATORS: --add-location=file --sort-by-file \
+      --package-name=borrowd-website --copyright-holder="Borrow'd contributors" --msgid-bugs-address=info@borrowd.org \
+      --output="$POT" "${SOURCES[@]}" \
+      2> >(grep -v -e 'embedded URL' -e 'embedded email' -e 'move it out of the translatable' -e '^vc-mtime:' >&2)
+    for po in $(catalogues); do
+      msgmerge --quiet --update --backup=none --add-location=file "$po" "$POT"
+    done
+    ;;
+  compile)
+    for po in $(catalogues); do
+      msgfmt --check-format --output-file="${po%.po}.mo" "$po"
+    done
+    ;;
+  add)
+    lang="${2:?usage: bin/i18n add <lang>}"
+    mkdir -p "locale/$lang/LC_MESSAGES"
+    msginit --no-translator --locale="$lang.UTF-8" --input="$POT" \
+      --output-file="locale/$lang/LC_MESSAGES/messages.po"
+    ;;
+  *)
+    sed -n '2,9p' "$0" | sed 's/^# \{0,1\}//'
+    exit 1
+    ;;
+esac
