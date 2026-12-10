@@ -31,6 +31,7 @@ $donate_url = 'https://www.every.org/borrowd?code=5d4801ab#/donate';
             </li>
           </ul>
           <div class="nav-cta">
+           <a class="btn btn--donate" href="<?= htmlspecialchars($donate_url) ?>" target="_blank" rel="noopener"><?= t('Donate') ?></a>
            <a class="btn btn--primary" href="https://app.borrowd.org/"><?= t('Sign in') ?></a> 
           </div>
         </div>
